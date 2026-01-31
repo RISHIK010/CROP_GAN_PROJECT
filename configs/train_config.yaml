@@ -1,0 +1,15 @@
+# Training Configuration
+learning_rate_g: 0.0002
+learning_rate_d: 0.0002
+beta1: 0.5
+beta2: 0.999
+num_epochs: 100
+label_smoothing: true
+smooth_real_labels: 0.9
+label_flip_probability: 0.05
+input_noise_std: 0.01
+gradient_clip: 1.0
+save_interval: 5
+log_interval: 100
+device: "cuda"
+mixed_precision: false

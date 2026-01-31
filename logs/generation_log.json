@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-01-31T10:11:59.842671",
+  "total_generated": 200,
+  "random_images": 50,
+  "reproducible_images": 20,
+  "interpolation_frames": 30,
+  "class_conditional_images": 100,
+  "output_dir": "generated_images",
+  "mode": "SIMULATION"
+}

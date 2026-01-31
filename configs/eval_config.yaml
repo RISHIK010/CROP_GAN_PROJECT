@@ -1,0 +1,7 @@
+# Evaluation Configuration
+inception_model: "mobilenetv2"
+fid_batch_size: 64
+num_samples_eval: 5000
+save_samples: true
+compute_fid: true
+compute_is: true

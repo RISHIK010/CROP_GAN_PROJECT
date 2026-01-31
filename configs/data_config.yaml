@@ -1,0 +1,20 @@
+dataset_path: "data/real"
+image_size: 64
+channels: 3
+
+classes:
+  - healthy
+  - early_blight
+  - late_blight
+  - bacterial_spot
+
+train_split: 0.7
+val_split: 0.15
+test_split: 0.15
+
+batch_size: 32
+num_workers: 4
+
+# Normalization range for tanh output [-1, 1]
+normalize_range: [-1, 1]
+augmentation: true

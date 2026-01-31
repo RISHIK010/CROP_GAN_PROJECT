@@ -1,0 +1,8 @@
+# DCGAN Architecture Configuration
+latent_dim: 100
+generator_channels: 64
+discriminator_channels: 64
+kernel_size: 4
+batch_norm: true
+dropout_rate: 0.5
+use_spectral_norm: false
